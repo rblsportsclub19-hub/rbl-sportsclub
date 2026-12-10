@@ -5,600 +5,330 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
-<meta name="description" content="Official website of RBL Sports Club, Vashafaru, Maldives.">
+<meta name="description" content="Official website of RBL Sports Club, representing HA. Vashafaru, Maldives. Established in 2019 and registered in 2024.">
 <title>RBL Sports Club | Official Website</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
   --black:#090909;
-  --panel:#141414;
-  --gold:#c9a44c;
-  --gold-light:#edcf83;
-  --red:#64151f;
-  --white:#f5f3ed;
-  --muted:#999999;
-  --line:rgba(201,164,76,.22);
+  --panel:#151515;
+  --gold:#c9a34a;
+  --light:#f4ead1;
+  --burgundy:#4b101d;
+  --muted:#aaa39a;
 }
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth;scroll-padding-top:85px}
-body {
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{
   background:var(--black);
-  color:var(--white);
-  font-family:'DM Sans',sans-serif;
-  line-height:1.6;
+  color:var(--light);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.7;
 }
-a {color:inherit;text-decoration:none}
-button {font:inherit}
-.container {width:min(1160px,90%);margin:auto}
-.gold {color:var(--gold)}
-.eyebrow {
-  color:var(--gold);
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:3px;
-  text-transform:uppercase;
-}
-.section {padding:95px 0}
-.section-heading {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(38px,6vw,60px);
-  font-weight:800;
-  line-height:1;
-  text-transform:uppercase;
-  margin:12px 0 18px;
-}
-.section-intro {color:var(--muted);max-width:550px;font-size:14px}
-.topline {height:3px;background:linear-gradient(90deg,var(--red),var(--gold),transparent)}
-
-/* HEADER */
-header {
-  height:82px;
-  position:sticky;
-  top:0;
-  z-index:100;
+a{color:inherit;text-decoration:none}
+header{
+  position:sticky;top:0;z-index:20;
   background:rgba(9,9,9,.96);
-  border-bottom:1px solid var(--line);
-  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(201,163,74,.3);
+  backdrop-filter:blur(12px);
 }
-.nav-wrap {
-  height:100%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
+.nav{
+  max-width:1200px;margin:auto;padding:12px 5%;
+  display:flex;align-items:center;justify-content:space-between;
 }
-.brand {display:flex;align-items:center;gap:12px}
-.brand img {width:48px;height:57px;object-fit:contain}
-.brand-name {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:24px;
-  font-weight:800;
-  line-height:1;
-}
-.brand-sub {font-size:9px;letter-spacing:2px;color:var(--gold)}
-.nav-links {display:flex;gap:25px;align-items:center}
-.nav-links a {
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:1px;
-  color:#d5d5d5;
-  transition:.25s;
-}
-.nav-links a:hover {color:var(--gold)}
-.menu-btn {
-  display:none;
-  background:none;
-  border:1px solid var(--line);
-  color:var(--gold);
-  padding:8px 12px;
-  font-size:22px;
-}
-
-/* HERO */
-.hero {
-  min-height:650px;
-  position:relative;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:49px;height:49px;object-fit:contain}
+.brand strong{color:var(--gold);letter-spacing:2px}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{font-size:12px;color:#ddd;transition:.2s}
+nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:1px solid var(--gold);color:var(--gold);padding:7px 11px}
+.hero{
+  min-height:590px;padding:100px 7%;
+  display:flex;align-items:center;justify-content:center;text-align:center;
   background:
-    linear-gradient(90deg,rgba(5,5,5,.97) 0%,rgba(5,5,5,.83) 48%,rgba(5,5,5,.3) 100%),
-    linear-gradient(0deg,#090909 0%,transparent 35%),
-    url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=2000&q=85') center/cover;
+  linear-gradient(120deg,rgba(0,0,0,.95),rgba(40,8,17,.85),rgba(0,0,0,.94)),
+  radial-gradient(circle at center,#60421b,transparent 65%);
+  border-bottom:1px solid #4b361a;
 }
-.hero:after {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:linear-gradient(110deg,transparent 55%,rgba(100,21,31,.18));
-  pointer-events:none;
+.hero-inner{max-width:850px}
+.hero img{width:125px;height:125px;object-fit:contain;margin-bottom:22px}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(42px,8vw,82px);line-height:1.05;letter-spacing:2px;margin:18px 0}
+h1 span{color:var(--gold)}
+.hero p{max-width:650px;margin:18px auto;color:#d2c9ba}
+.btn{
+ display:inline-block;margin:12px 6px;padding:12px 22px;
+ border:1px solid var(--gold);color:var(--gold);
+ letter-spacing:1px;font-size:12px;text-transform:uppercase;
 }
-.hero-content {position:relative;z-index:2;padding:95px 0;max-width:720px}
-.hero-crest {
-  width:110px;
-  height:130px;
-  object-fit:contain;
-  margin-bottom:28px;
-  filter:drop-shadow(0 8px 20px rgba(0,0,0,.5));
+.btn.primary{background:var(--gold);color:#100e09}
+section{padding:85px 7%;max-width:1300px;margin:auto}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head h2{font-size:clamp(28px,5vw,42px);letter-spacing:2px}
+.section-head h2 span{color:var(--gold)}
+.section-head p{color:var(--muted);margin-top:8px}
+.gold-line{width:55px;height:3px;background:var(--gold);margin:17px auto}
+.intro{max-width:850px;margin:auto;text-align:center;color:#d0c8bb;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+ background:linear-gradient(145deg,#191919,#101010);
+ border:1px solid #352b1c;padding:25px;border-radius:4px;
 }
-.hero h1 {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(55px,10vw,108px);
-  font-weight:900;
-  letter-spacing:-2px;
-  line-height:.88;
-  text-transform:uppercase;
+.card h3{color:var(--gold);margin-bottom:9px;font-size:18px}
+.card p,.card li{color:#c4bdb2;font-size:14px}
+.card ul{padding-left:18px}
+.number{font-size:38px;color:var(--gold);font-weight:bold}
+.history{background:linear-gradient(90deg,#180d10,#111)}
+.history-inner{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.year{border-left:2px solid var(--gold);padding:10px 22px;margin:15px 0}
+.year strong{font-size:28px;color:var(--gold)}
+.achievement{display:flex;flex-direction:column;gap:8px}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:4px 10px;font-size:11px;width:max-content}
+.community-card{border-top:2px solid var(--gold)}
+.notice{background:#21170e;border:1px solid #725522;padding:22px;text-align:center;color:#e8d9b9}
+.contact{text-align:center;background:linear-gradient(120deg,#160d10,#101010)}
+footer{border-top:1px solid #49391e;padding:35px 7%;text-align:center;color:var(--muted);font-size:12px}
+footer strong{color:var(--gold);letter-spacing:3px}
+@media(max-width:850px){
+ nav{display:none;position:absolute;top:73px;left:0;right:0;background:#101010;
+ padding:20px 7%;flex-direction:column;border-bottom:1px solid var(--gold)}
+ nav.open{display:flex}
+ .menu{display:block}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .history-inner{grid-template-columns:1fr}
 }
-.hero h1 span {color:var(--gold)}
-.hero-motto {
-  margin-top:24px;
-  font-size:clamp(15px,2vw,19px);
-  font-weight:700;
-  letter-spacing:5px;
-}
-.hero-location {
-  color:#c2c2c2;
-  font-size:11px;
-  letter-spacing:3px;
-  margin-top:16px;
-}
-.hero-actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-.btn {
-  display:inline-block;
-  padding:14px 23px;
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-  transition:.25s;
-}
-.btn-gold {background:var(--gold);color:#090909}
-.btn-gold:hover {background:var(--gold-light);transform:translateY(-2px)}
-.btn-outline {border:1px solid rgba(255,255,255,.5)}
-.btn-outline:hover {border-color:var(--gold);color:var(--gold)}
-
-/* CLUB STRIP */
-.identity-strip {
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
-  background:#101010;
-}
-.identity-grid {display:grid;grid-template-columns:repeat(3,1fr)}
-.identity-item {padding:25px;text-align:center;border-right:1px solid var(--line)}
-.identity-item:last-child {border:0}
-.identity-item strong {
-  display:block;
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:23px;
-  color:var(--gold);
-  letter-spacing:1px;
-}
-.identity-item span {font-size:9px;letter-spacing:2px;color:var(--muted)}
-
-/* MATCH CENTRE */
-.match-section {background:#0d0d0d}
-.match-card {
-  margin-top:35px;
-  border:1px solid var(--line);
-  background:linear-gradient(135deg,#181818,#101010);
-  padding:35px;
-}
-.match-top {display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.match-label {font-size:10px;color:var(--gold);letter-spacing:2px;font-weight:700}
-.match-status {font-size:10px;color:var(--muted);letter-spacing:1px}
-.match-placeholder {
-  padding:35px 0;
-  display:grid;
-  grid-template-columns:1fr auto 1fr;
-  align-items:center;
-  text-align:center;
-  gap:20px;
-}
-.match-placeholder strong {
-  display:block;
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(22px,4vw,36px);
-  text-transform:uppercase;
-}
-.match-placeholder span {font-size:10px;color:var(--muted)}
-.match-vs {font-family:'Barlow Condensed',sans-serif;font-size:26px;color:var(--gold)}
-.match-note {text-align:center;font-size:11px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
-
-/* NEWS */
-.news-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
-.news-card {
-  background:var(--panel);
-  border:1px solid #252525;
-  min-height:215px;
-  padding:25px;
-  display:flex;
-  flex-direction:column;
-  justify-content:space-between;
-  transition:.3s;
-}
-.news-card:hover {border-color:var(--gold);transform:translateY(-4px)}
-.news-number {font-family:'Barlow Condensed',sans-serif;font-size:42px;color:#353535}
-.news-card h3 {font-family:'Barlow Condensed',sans-serif;font-size:25px;text-transform:uppercase}
-.news-card p {font-size:12px;color:var(--muted);margin-top:8px}
-.news-tag {font-size:9px;color:var(--gold);letter-spacing:2px}
-
-/* ABOUT */
-.about-section {background:#111}
-.about-grid {display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
-.about-visual {
-  min-height:350px;
-  border:1px solid var(--line);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:radial-gradient(ellipse at center,#292016,#101010 68%);
-  padding:30px;
-}
-.about-visual img {width:min(230px,75%);max-height:280px;object-fit:contain}
-.about-copy p {color:#aaa;font-size:14px;margin:20px 0}
-.about-facts {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
-.fact {padding:16px;border-left:2px solid var(--gold);background:#191919}
-.fact strong {display:block;font-family:'Barlow Condensed',sans-serif;font-size:23px;color:var(--gold)}
-.fact span {font-size:10px;color:var(--muted);letter-spacing:1px}
-
-/* SQUAD */
-.squad-section {background:#090909}
-.squad-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
-.squad-card {
-  min-height:170px;
-  background:linear-gradient(145deg,#1b1b1b,#101010);
-  border:1px solid #292929;
-  display:flex;
-  flex-direction:column;
-  justify-content:flex-end;
-  padding:22px;
-}
-.squad-card .number {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:45px;
-  color:var(--gold);
-  line-height:1;
-}
-.squad-card strong {font-size:13px;letter-spacing:1px}
-.squad-card span {font-size:10px;color:var(--muted)}
-.placeholder-note {font-size:11px;color:var(--muted);margin-top:18px}
-
-/* GALLERY */
-.gallery-grid {display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;margin-top:35px}
-.gallery-tile {
-  min-height:190px;
-  display:flex;
-  align-items:flex-end;
-  padding:20px;
-  background:linear-gradient(0deg,#080808,transparent),linear-gradient(135deg,#29221a,#151515);
-  border:1px solid var(--line);
-}
-.gallery-tile strong {font-family:'Barlow Condensed',sans-serif;font-size:21px;text-transform:uppercase}
-.gallery-tile span {display:block;color:var(--gold);font-size:9px;letter-spacing:2px}
-
-/* SPONSORS */
-.sponsor-section {background:#111}
-.sponsor-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:35px}
-.sponsor-box {
-  min-height:110px;
-  border:1px solid var(--line);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:15px;
-  text-align:center;
-  color:#aaa;
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:17px;
-  letter-spacing:1px;
-}
-
-/* CONTACT */
-.contact-section {background:#090909}
-.contact-panel {
-  margin-top:30px;
-  padding:35px;
-  border:1px solid var(--line);
-  background:linear-gradient(120deg,#191512,#101010);
-}
-.contact-panel p {color:var(--muted);font-size:13px;margin-top:10px}
-.contact-link {display:inline-block;margin-top:20px;color:var(--gold);font-size:12px}
-
-/* FOOTER */
-footer {border-top:1px solid var(--line);padding:40px 0;background:#080808}
-.footer-wrap {display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap}
-.footer-brand {font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:800}
-.footer-brand span {color:var(--gold)}
-.footer-copy {font-size:10px;color:#777;letter-spacing:1px}
-
-/* MOBILE */
-@media(max-width:800px) {
-  .nav-links {
-    display:none;
-    position:absolute;
-    top:81px;
-    left:0;
-    width:100%;
-    padding:22px 5%;
-    background:#101010;
-    border-bottom:1px solid var(--line);
-    flex-direction:column;
-    align-items:flex-start;
-    gap:20px;
-  }
-  .nav-links.open {display:flex}
-  .menu-btn {display:block}
-  .hero {min-height:590px;background-position:60% center}
-  .hero-content {padding:75px 0}
-  .news-grid {grid-template-columns:1fr}
-  .about-grid {grid-template-columns:1fr;gap:30px}
-  .squad-grid {grid-template-columns:1fr 1fr}
-  .gallery-grid {grid-template-columns:1fr 1fr}
-  .gallery-tile:first-child {grid-column:span 2}
-  .sponsor-grid {grid-template-columns:1fr 1fr}
-}
-@media(max-width:430px) {
-  .section {padding:70px 0}
-  .identity-item {padding:18px 5px}
-  .identity-item strong {font-size:19px}
-  .identity-item span {font-size:8px;letter-spacing:1px}
-  .match-card {padding:20px 12px}
-  .match-placeholder {gap:8px}
-  .match-placeholder strong {font-size:20px}
-  .squad-grid {grid-template-columns:1fr 1fr}
-  .squad-card {padding:15px}
-  .about-visual {min-height:270px}
+@media(max-width:550px){
+ section{padding:65px 6%}
+ .grid{grid-template-columns:1fr}
+ .hero{min-height:540px;padding:75px 6%}
+ .brand strong{font-size:13px}
 }
 </style>
 </head>
 
 <body>
-<div class="topline"></div>
-
 <header>
-  <div class="container nav-wrap">
-    <a href="#home" class="brand">
-      <img src="rbl-crest.png" alt="RBL Sports Club crest">
-      <div>
-        <div class="brand-name">RBL <span class="gold">SPORTS CLUB</span></div>
-        <div class="brand-sub">VASHAFARU · MALDIVES</div>
-      </div>
-    </a>
-
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">HOME</a>
-      <a href="#about">CLUB</a>
-      <a href="#squad">SQUAD</a>
-      <a href="#matches">MATCH CENTRE</a>
-      <a href="#news">NEWS</a>
-      <a href="#gallery">GALLERY</a>
-      <a href="#partners">PARTNERS</a>
-      <a href="#contact">CONTACT</a>
-    </nav>
-  </div>
+ <div class="nav">
+  <a class="brand" href="#home">
+   <img src="rbl-crest.png" alt="RBL Sports Club crest">
+   <div><strong>RBL SPORTS CLUB</strong><small>VASHAFARU · MALDIVES</small></div>
+  </a>
+  <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">MENU ☰</button>
+  <nav>
+   <a href="#home">HOME</a>
+   <a href="#about">ABOUT</a>
+   <a href="#history">HISTORY</a>
+   <a href="#achievements">ACHIEVEMENTS</a>
+   <a href="#teams">TEAMS</a>
+   <a href="#matches">MATCHES</a>
+   <a href="#tournaments">TOURNAMENTS</a>
+   <a href="#community">COMMUNITY</a>
+   <a href="#news">NEWS</a>
+   <a href="#gallery">GALLERY</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+ </div>
 </header>
 
 <main>
 <section class="hero" id="home">
-  <div class="container hero-content">
-    <img class="hero-crest" src="rbl-crest.png" alt="Official RBL lion crest">
-    <div class="eyebrow">THE PRIDE OF VASHAFARU</div>
-    <h1>RBL<br><span>SPORTS CLUB</span></h1>
-    <div class="hero-motto">WE WON'T BACK DOWN.</div>
-    <div class="hero-location">VASHAFARU, MALDIVES &nbsp; · &nbsp; ESTABLISHED 2019</div>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="#matches">MATCH CENTRE</a>
-      <a class="btn btn-outline" href="#about">DISCOVER THE CLUB</a>
-    </div>
-  </div>
+ <div class="hero-inner">
+  <img src="rbl-crest.png" alt="Official RBL crest">
+  <div class="eyebrow">HA. Vashafaru · Maldives</div>
+  <h1>RBL <span>SPORTS CLUB</span></h1>
+  <p>More than football. One club. One community. A journey built on determination, discipline and pride.</p>
+  <h2 style="color:#c9a34a;letter-spacing:4px;font-size:18px;margin-top:24px">WE WON’T BACK DOWN.</h2>
+  <a class="btn primary" href="#about">DISCOVER OUR CLUB</a>
+  <a class="btn" href="#achievements">OUR ACHIEVEMENTS</a>
+ </div>
 </section>
 
-<div class="identity-strip">
-  <div class="container identity-grid">
-    <div class="identity-item">
-      <strong>2019</strong>
-      <span>YEAR ESTABLISHED</span>
-    </div>
-    <div class="identity-item">
-      <strong>VASHAFARU</strong>
-      <span>OUR HOME</span>
-    </div>
-    <div class="identity-item">
-      <strong>ONE CLUB</strong>
-      <span>ONE IDENTITY</span>
-    </div>
+<section id="about">
+ <div class="section-head">
+  <div class="eyebrow">WHO WE ARE</div>
+  <h2>ABOUT <span>RBL</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <p class="intro">
+  RBL Sports Club is a community-based sports club representing HA. Vashafaru,
+  Haa Alif Atoll, Maldives. Officially established in 2019 and formally
+  registered in 2024, the club is committed to developing football,
+  encouraging sporting participation and representing its island with pride.
+  Our identity is built around determination, teamwork, discipline,
+  respect and sportsmanship.
+ </p>
+ <div class="grid" style="margin-top:40px">
+  <div class="card"><h3>OUR VISION</h3><p>To build a strong and respected sporting club that represents Vashafaru with pride and continues to develop football.</p></div>
+  <div class="card"><h3>OUR MISSION</h3><p>To encourage participation, develop players, compete with determination and contribute positively to our community.</p></div>
+  <div class="card"><h3>OUR VALUES</h3><p>Teamwork, discipline, respect, sportsmanship, determination and community spirit.</p></div>
+ </div>
+</section>
+
+<div class="history">
+<section id="history">
+ <div class="section-head">
+  <div class="eyebrow">OUR JOURNEY</div>
+  <h2>CLUB <span>HISTORY</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <div class="history-inner">
+  <div>
+   <p>RBL Sports Club was officially established in 2019 in HA. Vashafaru, Maldives. The club was formally registered in 2024, marking an important milestone in its development.</p>
+   <p style="margin-top:16px;color:#c5bbae">From its beginnings, RBL has aimed to develop football, encourage participation and create a positive sporting presence in the community.</p>
   </div>
+  <div>
+   <div class="year"><strong>2019</strong><p>Official establishment of RBL Sports Club.</p></div>
+   <div class="year"><strong>2024</strong><p>Formal club registration.</p></div>
+   <div class="year"><strong>2025–2026</strong><p>Recorded competitive achievements and community activities.</p></div>
+  </div>
+ </div>
+ <div class="notice" style="margin-top:30px">
+  REGISTRATION NUMBER<br>
+  <strong style="color:#d6b45e;font-size:20px">141-COS-C/CERT/2024/70</strong>
+ </div>
+</section>
 </div>
 
-<section class="section match-section" id="matches">
-  <div class="container">
-    <div class="eyebrow">FOLLOW THE CLUB</div>
-    <h2 class="section-heading">MATCH <span class="gold">CENTRE</span></h2>
-    <p class="section-intro">Official RBL Sports Club fixtures and results. Match information will be published here as it is confirmed.</p>
-
-    <div class="match-card">
-      <div class="match-top">
-        <span class="match-label">FIRST TEAM · FIXTURES & RESULTS</span>
-        <span class="match-status">MATCH INFORMATION TO BE UPDATED</span>
-      </div>
-      <div class="match-placeholder">
-        <div>
-          <strong>RBL SPORTS CLUB</strong>
-          <span>HOME CLUB</span>
-        </div>
-        <div class="match-vs">VS</div>
-        <div>
-          <strong>OPPONENT</strong>
-          <span>TO BE CONFIRMED</span>
-        </div>
-      </div>
-      <div class="match-note">Opponent · Date · Kick-off · Venue — To be announced</div>
-    </div>
+<section id="achievements">
+ <div class="section-head">
+  <div class="eyebrow">MILESTONES</div>
+  <h2>OUR <span>ACHIEVEMENTS</span></h2>
+  <div class="gold-line"></div>
+  <p>Recorded competitive achievements of RBL.</p>
+ </div>
+ <div class="grid">
+  <div class="card achievement">
+   <div class="number">01</div><span class="tag">RUNNER-UP</span>
+   <h3>MP Sharee Cup 2025</h3><p>RBL Sports Club finished as runner-up.</p>
   </div>
+  <div class="card achievement">
+   <div class="number">02</div><span class="tag">QUARTER-FINALIST</span>
+   <h3>SENT U23 Futsal Tournament 2025</h3><p>Reached the quarter-final stage.</p>
+  </div>
+  <div class="card achievement">
+   <div class="number">03</div><span class="tag">RUNNER-UP</span>
+   <h3>Vashafaru Council Cup 2026</h3><p>RBL Senior Team.</p>
+  </div>
+  <div class="card achievement">
+   <div class="number">04</div><span class="tag">THIRD PLACE</span>
+   <h3>Vashafaru Council Cup 2026</h3><p>RBL NC achieved third place and Fair Play Team recognition.</p>
+  </div>
+ </div>
 </section>
 
-<section class="section" id="news">
-  <div class="container">
-    <div class="eyebrow">THE LATEST FROM RBL</div>
-    <h2 class="section-heading">CLUB <span class="gold">NEWS</span></h2>
-    <p class="section-intro">Official announcements, team updates and tournament coverage from RBL Sports Club.</p>
-
-    <div class="news-grid">
-      <article class="news-card">
-        <div class="news-number">01</div>
-        <div>
-          <span class="news-tag">OFFICIAL ANNOUNCEMENT</span>
-          <h3>Club News</h3>
-          <p>New club announcements will appear here.</p>
-        </div>
-      </article>
-      <article class="news-card">
-        <div class="news-number">02</div>
-        <div>
-          <span class="news-tag">TOURNAMENT UPDATES</span>
-          <h3>Competition</h3>
-          <p>Official tournament news and updates will appear here.</p>
-        </div>
-      </article>
-      <article class="news-card">
-        <div class="news-number">03</div>
-        <div>
-          <span class="news-tag">TEAM UPDATES</span>
-          <h3>First Team</h3>
-          <p>Squad and team announcements will appear here.</p>
-        </div>
-      </article>
-    </div>
-  </div>
+<section id="teams">
+ <div class="section-head">
+  <div class="eyebrow">OUR REPRESENTATIVES</div>
+  <h2>OUR <span>TEAMS</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <div class="grid">
+  <div class="card"><h3>RBL SENIOR TEAM</h3><p>The senior team represents RBL in competitive football tournaments.</p></div>
+  <div class="card"><h3>RBL NC</h3><p>A team under the RBL club identity, with its own competitive participation and achievements.</p></div>
+  <div class="card"><h3>PLAYER DEVELOPMENT</h3><p>RBL aims to encourage participation and support the development of football players in Vashafaru.</p></div>
+ </div>
+ <p style="text-align:center;color:#aaa;margin-top:22px">Player profiles and squad information will be added when confirmed.</p>
 </section>
 
-<section class="section about-section" id="about">
-  <div class="container about-grid">
-    <div class="about-visual">
-      <img src="rbl-crest.png" alt="RBL Sports Club original crest">
-    </div>
-    <div class="about-copy">
-      <div class="eyebrow">OUR CLUB · OUR IDENTITY</div>
-      <h2 class="section-heading">MORE THAN<br><span class="gold">FOOTBALL.</span></h2>
-      <p>RBL Sports Club represents Vashafaru, Maldives. Established in 2019, the club is built around ambition, commitment, unity and the spirit of competition.</p>
-      <p>Our identity is represented by the RBL lion crest and one belief that defines our mentality.</p>
-      <div class="about-facts">
-        <div class="fact"><strong>2019</strong><span>ESTABLISHED</span></div>
-        <div class="fact"><strong>VASHAFARU</strong><span>OUR HOME</span></div>
-      </div>
-      <p class="gold"><strong>WE WON'T BACK DOWN.</strong></p>
-    </div>
-  </div>
+<section id="matches">
+ <div class="section-head">
+  <div class="eyebrow">ON THE PITCH</div>
+  <h2>FIXTURES & <span>RESULTS</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <div class="notice">Official fixtures, match results and standings will be published here when verified.</div>
+ <div class="grid" style="margin-top:20px">
+  <div class="card"><h3>UPCOMING FIXTURES</h3><p>Competition schedules and match information.</p></div>
+  <div class="card"><h3>RECENT RESULTS</h3><p>Final scores and match reports.</p></div>
+  <div class="card"><h3>STANDINGS</h3><p>Competition tables and team positions.</p></div>
+ </div>
 </section>
 
-<section class="section squad-section" id="squad">
-  <div class="container">
-    <div class="eyebrow">THE PLAYERS</div>
-    <h2 class="section-heading">FIRST TEAM <span class="gold">SQUAD</span></h2>
-    <p class="section-intro">Meet the players representing RBL Sports Club. Official player profiles and photographs will be added after confirmation.</p>
-
-    <div class="squad-grid">
-      <div class="squad-card">
-        <div class="number">01</div>
-        <strong>PLAYER PROFILE</strong>
-        <span>Goalkeeper · Details pending</span>
-      </div>
-      <div class="squad-card">
-        <div class="number">02</div>
-        <strong>PLAYER PROFILE</strong>
-        <span>Defender · Details pending</span>
-      </div>
-      <div class="squad-card">
-        <div class="number">03</div>
-        <strong>PLAYER PROFILE</strong>
-        <span>Midfielder · Details pending</span>
-      </div>
-    </div>
-    <p class="placeholder-note">Official player names, shirt numbers, positions and photographs will be published after club verification.</p>
-  </div>
+<section id="tournaments">
+ <div class="section-head">
+  <div class="eyebrow">OUR COMPETITIONS</div>
+  <h2>TOURNAMENT <span>HISTORY</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <div class="grid">
+  <div class="card"><h3>MP SHAREE CUP</h3><p>RBL's recorded runner-up achievement in 2025.</p></div>
+  <div class="card"><h3>SENT U23 FUTSAL</h3><p>Quarter-finalist in the 2025 tournament.</p></div>
+  <div class="card"><h3>VASHAFARU COUNCIL CUP</h3><p>Recorded senior and RBL NC team achievements in 2026.</p></div>
+ </div>
 </section>
 
-<section class="section" id="gallery">
-  <div class="container">
-    <div class="eyebrow">MOMENTS THAT DEFINE US</div>
-    <h2 class="section-heading">CLUB <span class="gold">GALLERY</span></h2>
-    <p class="section-intro">The moments, memories and people behind RBL Sports Club.</p>
-    <div class="gallery-grid">
-      <div class="gallery-tile">
-        <div><span>01 · MATCHDAY</span><strong>Match Photography</strong></div>
-      </div>
-      <div class="gallery-tile">
-        <div><span>02 · THE TEAM</span><strong>Team Portraits</strong></div>
-      </div>
-      <div class="gallery-tile">
-        <div><span>03 · TRAINING</span><strong>Behind The Scenes</strong></div>
-      </div>
-    </div>
-    <p class="placeholder-note">Official club photographs will replace these gallery placeholders.</p>
-  </div>
+<div class="history">
+<section id="community">
+ <div class="section-head">
+  <div class="eyebrow">BEYOND THE GAME</div>
+  <h2>OUR <span>COMMUNITY</span></h2>
+  <div class="gold-line"></div>
+  <p>Making a positive contribution beyond the football field.</p>
+ </div>
+ <div class="grid">
+  <div class="card community-card"><h3>COMMUNITY CLEANLINESS</h3><p>Donation of dustbins to support community cleanliness.</p></div>
+  <div class="card community-card"><h3>EDUCATION</h3><p>Best All-Round Student Prize for the 2024 and 2025 academic years.</p></div>
+  <div class="card community-card"><h3>COMMUNITY ACTIVITIES</h3><p>Providing water and juice for mosque iftar activities.</p></div>
+  <div class="card community-card"><h3>SCHOOL WORKING DAY</h3><p>Support for Vashafaru School Working Day 2026.</p></div>
+  <div class="card community-card"><h3>TEACHERS’ DAY</h3><p>Support for Vashafaru School PTA Teachers’ Day celebration 2026.</p></div>
+ </div>
+</section>
+</div>
+
+<section id="news">
+ <div class="section-head">
+  <div class="eyebrow">LATEST UPDATES</div>
+  <h2>NEWS & <span>ANNOUNCEMENTS</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <div class="notice">Official club announcements, tournament updates and match reports will appear here.</div>
 </section>
 
-<section class="section sponsor-section" id="partners">
-  <div class="container">
-    <div class="eyebrow">POWERED BY OUR SUPPORTERS</div>
-    <h2 class="section-heading">SPONSORS <span class="gold">& PARTNERS</span></h2>
-    <p class="section-intro">We recognise the organisations and supporters who stand behind RBL Sports Club.</p>
-    <div class="sponsor-grid">
-      <div class="sponsor-box">OFFICIAL PARTNER</div>
-      <div class="sponsor-box">OFFICIAL PARTNER</div>
-      <div class="sponsor-box">OFFICIAL PARTNER</div>
-      <div class="sponsor-box">OFFICIAL PARTNER</div>
-    </div>
-    <p class="placeholder-note">Confirmed sponsor names and original logos will be added after approval.</p>
-  </div>
+<section id="gallery">
+ <div class="section-head">
+  <div class="eyebrow">MEMORIES & MOMENTS</div>
+  <h2>PHOTO & <span>VIDEO GALLERY</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <div class="grid">
+  <div class="card"><h3>MATCH PHOTOGRAPHS</h3><p>Competition and match-day photographs.</p></div>
+  <div class="card"><h3>TEAM PHOTOGRAPHS</h3><p>Official team and squad photographs.</p></div>
+  <div class="card"><h3>CLUB ACTIVITIES</h3><p>Training, events and community activities.</p></div>
+ </div>
+ <p style="text-align:center;color:#aaa;margin-top:22px">Official RBL photographs and videos can be added to this gallery.</p>
 </section>
 
-<section class="section contact-section" id="contact">
-  <div class="container">
-    <div class="eyebrow">GET IN TOUCH</div>
-    <h2 class="section-heading">CONTACT <span class="gold">RBL</span></h2>
-    <div class="contact-panel">
-      <h3 class="section-heading" style="font-size:34px">RBL SPORTS CLUB</h3>
-      <p>Vashafaru, Haa Alif Atoll, Maldives.</p>
-      <p>For official club enquiries, sponsorship opportunities and partnership requests, contact the club through its official communication channels.</p>
-      <a class="contact-link" href="#home">OFFICIAL CLUB WEBSITE ↑</a>
-    </div>
-  </div>
+<section class="contact" id="contact">
+ <div class="section-head">
+  <div class="eyebrow">GET IN TOUCH</div>
+  <h2>CONTACT <span>RBL</span></h2>
+  <div class="gold-line"></div>
+ </div>
+ <h3 style="color:#c9a34a">RBL SPORTS CLUB</h3>
+ <p>HA. Vashafaru, Haa Alif Atoll, Maldives</p>
+ <p style="margin-top:15px">Email: <a href="mailto:rblsportsclub19@gmail.com">rblsportsclub19@gmail.com</a></p>
+ <p>Telephone: <a href="tel:+9609670282">9670282</a></p>
+ <p style="margin-top:15px;color:#aaa;font-size:13px">Contact person listed in the club proposal: Mohamed Afnan.</p>
 </section>
 </main>
 
 <footer>
-  <div class="container footer-wrap">
-    <div>
-      <div class="footer-brand">RBL <span>SPORTS CLUB</span></div>
-      <div class="footer-copy">VASHAFARU · MALDIVES · EST. 2019</div>
-    </div>
-    <div class="footer-copy">WE WON'T BACK DOWN.</div>
-    <div class="footer-copy">© 2026 RBL SPORTS CLUB</div>
-  </div>
+ <strong>RBL SPORTS CLUB</strong>
+ <p>HA. Vashafaru · Maldives</p>
+ <p>Established 2019 · Registered 2024</p>
+ <p>Registration No. 141-COS-C/CERT/2024/70</p>
+ <p style="color:#c9a34a;margin-top:15px;letter-spacing:3px">WE WON’T BACK DOWN.</p>
+ <p style="margin-top:15px">© <span id="year"></span> RBL Sports Club. All rights reserved.</p>
 </footer>
 
 <script>
-const menuBtn = document.getElementById('menuBtn');
-const navLinks = document.getElementById('navLinks');
-
-menuBtn.addEventListener('click', () => {
-  const isOpen = navLinks.classList.toggle('open');
-  menuBtn.setAttribute('aria-expanded', isOpen);
-  menuBtn.textContent = isOpen ? '×' : '☰';
-});
-
-document.querySelectorAll('.nav-links a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-    menuBtn.textContent = '☰';
-  });
+document.getElementById("year").textContent=new Date().getFullYear();
+document.querySelectorAll("nav a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  document.querySelector("nav").classList.remove("open");
+ });
 });
 </script>
 </body>
