@@ -1,0 +1,82 @@
+
+<section class="social-platforms">
+  <h2>CONNECT WITH RBL</h2>
+  <p>Follow RBL Sports Club on our official social media platforms.</p>
+
+  <div class="social-links">
+
+    <a href="https://www.facebook.com/RBLFCWWBD/"
+       target="_blank" rel="noopener noreferrer"
+       class="social-link facebook">
+      <i class="fab fa-facebook-f"></i>
+      <span>Facebook</span>
+    </a>
+
+    <a href="https://www.instagram.com/rblsc_official/"
+       target="_blank" rel="noopener noreferrer"
+       class="social-link instagram">
+      <i class="fab fa-instagram"></i>
+      <span>Instagram</span>
+    </a>
+
+  </div>
+</section>
+
+<style>
+.social-platforms {
+  background: #111111;
+  color: #ffffff;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.social-platforms h2 {
+  color: #d4af37;
+  letter-spacing: 3px;
+  font-size: 25px;
+}
+
+.social-platforms p {
+  color: #bdbdbd;
+  margin-bottom: 30px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 25px;
+  border: 1px solid #b08d36;
+  border-radius: 5px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-link:hover {
+  background: #b08d36;
+  color: #111111;
+  transform: translateY(-3px);
+}
+
+.social-link i {
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .social-links {
+    flex-direction: column;
+  }
+
+  .social-link {
+    justify-content: center;
+  }
+}
+</style>
